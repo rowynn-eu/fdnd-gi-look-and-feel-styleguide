@@ -364,7 +364,7 @@
         min-width: 160px;
         display: block;
         padding: var(--spacing-xs);
-        transition-duration: 0.125s;
+        transition-duration: var(--duration);
 
         &:has(input:checked){
             background-color: var(--accent-muted);
@@ -384,7 +384,7 @@
         width: 100%;
         border-radius: var(--rounded-lg);
         background-color: var(--bg-1);
-        transition-duration: 0.125s;
+        transition-duration: var(--duration);
         margin-top: var(--spacing-md);
         margin-bottom: var(--spacing-md);
 
@@ -438,7 +438,7 @@
         border-radius: var(--rounded-lg);
         background-color: var(--bg-1);
 
-        transition-duration: 0.125s;
+        transition-duration: var(--duration);
 
          svg {
             fill: var(--fg-0);
@@ -479,7 +479,7 @@
         justify-content: center;
         align-items: center;
         padding: var(--spacing-sm);
-        transition-duration: 0.125s;
+        transition-duration: var(--duration);
         
         border-radius: var(--rounded-xs);
         border: none;
